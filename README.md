@@ -2,8 +2,6 @@
 
 > WeCode Coding Club Project 3 · DevOps
 
-**Status: idea.** The team has not started yet. This page explains the idea. We will decide the details together.
-
 ## The idea
 
 Websites go down. Big apps notice it within seconds, because they watch their services all the time and have a plan for when something breaks.
